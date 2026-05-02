@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Anand Prajapati
+💻 **Aspiring MERN Stack Developer**
 
-<!--
-**anandprajapatidev/anandprajapatidev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I am currently studying at **I.E.T. Lucknow** and building my career in **Full Stack Web Development (MERN Stack)**.
+I have a strong foundation in **HTML, CSS, and JavaScript**, and I am currently learning **React** to move towards advanced frontend development.
 
-Here are some ideas to get you started:
+## 📈 Currently Learning
+* React.js ⚛️
+* Advanced JavaScript
+* DOM Manipulation
+* Preparing for Backend Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Goal
+To become a skilled **MERN Full Stack Developer** and build impactful web applications.
+
+## 📫 Connect With Me
+* GitHub: https://github.com/anandprajapatidev
+
+⭐ *Check out my projects and follow my journey!*
